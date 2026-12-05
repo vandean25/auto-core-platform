@@ -21,6 +21,7 @@ import {
     Warehouse,
     Wrench,
 } from "lucide-react"
+import { can, type Access } from "@/access/access"
 import type settings from "../../../../locales/de/settings.json"
 
 const SETTINGS_TABS = ["finance", "voice-translation", "revenue-groups", "brands", "legal-entities", "sites", "locations", "employees", "bays", "hours", "labor", "vehicle-data", "margin-rules", "data-import", "custom-fields", "online-booking", "team", "api-keys", "audit-logs", "notifications"] as const
@@ -30,10 +31,10 @@ const SETTINGS_TAB_SET: ReadonlySet<string> = new Set(SETTINGS_TABS)
 
 export const ADMIN_ONLY_TABS: ReadonlySet<SettingsTab> = new Set(["legal-entities", "sites", "vehicle-data", "margin-rules", "data-import", "custom-fields", "team", "api-keys", "audit-logs"])
 
-/** Owners and admins always see the switch; advisors only once online booking is on; mechanics never. */
-export function canSeeOnlineBookingTab(role: string | null | undefined, onlineBookingEnabled: boolean): boolean {
-    if (role === "OWNER" || role === "ADMIN") return true
-    return role === "SALES" && onlineBookingEnabled
+/** Members who manage the settings always see the switch; readers only once online booking is on. */
+export function canSeeOnlineBookingTab(access: Access | null | undefined, onlineBookingEnabled: boolean): boolean {
+    if (can(access, "online_booking.settings.manage")) return true
+    return can(access, "online_booking.settings.read") && onlineBookingEnabled
 }
 
 export function getVisibleTabs(canManage: boolean, customFieldsEnabled = false, onlineBookingVisible = false): readonly SettingsTab[] {
@@ -46,17 +47,16 @@ export function getVisibleTabs(canManage: boolean, customFieldsEnabled = false, 
 }
 
 type SettingsSessionFlags = {
-    activeRole?: string | null
     customFieldsEnabled?: boolean
     onlineBookingEnabled?: boolean
 }
 
 /** Tabs the signed-in session may open; a missing session sees the non-admin set. */
-export function getVisibleTabsForSession(session: SettingsSessionFlags | undefined, canManage: boolean): readonly SettingsTab[] {
+export function getVisibleTabsForSession(session: SettingsSessionFlags | undefined, access: Access | null | undefined, canManage: boolean): readonly SettingsTab[] {
     return getVisibleTabs(
         canManage,
         Boolean(session?.customFieldsEnabled),
-        canSeeOnlineBookingTab(session?.activeRole, Boolean(session?.onlineBookingEnabled)),
+        canSeeOnlineBookingTab(access, Boolean(session?.onlineBookingEnabled)),
     )
 }
 
