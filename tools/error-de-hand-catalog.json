@@ -596,5 +596,7 @@
   "CUSTOMER_IS_BILL_TO": "Dieser Kunde ist bei Aufträgen als Rechnungsempfänger eingetragen. Entfernen Sie ihn dort zuerst.",
   "CUSTOMER_BILL_TO_SELF": "Der Kunde kann nicht sein eigener Rechnungsempfänger sein.",
   "CUSTOMER_BILL_TO_CHAIN": "Der Rechnungsempfänger hat selbst einen Rechnungsempfänger oder ist schon Rechnungsempfänger.",
-  "CUSTOMER_BILL_TO_NOT_FOUND": "Rechnungsempfänger nicht gefunden."
+  "CUSTOMER_BILL_TO_NOT_FOUND": "Rechnungsempfänger nicht gefunden.",
+  "CUSTOMER_PRICE_GROUP_NOT_FOUND": "Preisgruppe nicht gefunden.",
+  "CUSTOMER_PRICE_GROUP_INACTIVE": "Die Preisgruppe ist inaktiv."
 }
