@@ -262,6 +262,17 @@
       "label": "Price group",
       "none": "None",
       "inactiveSuffix": "inactive"
+    },
+    "paymentTerms": {
+      "section": "Payment terms",
+      "days": "Payment term (days)",
+      "daysHint": "Empty: company default",
+      "text": "Payment text",
+      "errors": {
+        "integer": "Enter a whole number.",
+        "range": "Enter 0 to {{max}} days."
+      },
+      "save": "Save"
     }
   },
   "activity": {

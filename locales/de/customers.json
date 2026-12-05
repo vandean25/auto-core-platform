@@ -262,6 +262,17 @@
       "label": "Preisgruppe",
       "none": "Keine",
       "inactiveSuffix": "inaktiv"
+    },
+    "paymentTerms": {
+      "section": "Zahlungsbedingungen",
+      "days": "Zahlungsziel (Tage)",
+      "daysHint": "Leer: Standard der Firma",
+      "text": "Zahlungstext",
+      "errors": {
+        "integer": "Bitte eine ganze Zahl eingeben.",
+        "range": "Bitte 0 bis {{max}} Tage eingeben."
+      },
+      "save": "Speichern"
     }
   },
   "activity": {

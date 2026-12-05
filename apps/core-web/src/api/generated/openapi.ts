@@ -7519,6 +7519,8 @@ export interface components {
             preferred_language?: components["schemas"]["DisplayLanguage"] | null;
             block_level?: components["schemas"]["CustomerBlockLevel"];
             block_reason?: string | null;
+            payment_terms_days?: number | null;
+            payment_terms_text?: string | null;
             custom_fields?: {
                 [key: string]: unknown;
             };
@@ -7982,6 +7984,8 @@ export interface components {
             preferred_language?: components["schemas"]["DisplayLanguage"] | null;
             block_level?: components["schemas"]["CustomerBlockLevel"];
             block_reason?: string | null;
+            payment_terms_days?: number | null;
+            payment_terms_text?: string | null;
             /**
              * Format: uuid
              * @description Different payer (bill-to customer); prefilled on new orders.
@@ -8153,6 +8157,8 @@ export interface components {
             preferred_language?: components["schemas"]["DisplayLanguage"] | null;
             block_level?: components["schemas"]["CustomerBlockLevel"];
             block_reason?: string | null;
+            payment_terms_days?: number | null;
+            payment_terms_text?: string | null;
             /**
              * Format: uuid
              * @description Different payer (bill-to customer); prefilled on new orders.
@@ -9027,6 +9033,8 @@ export interface components {
             preferred_language?: components["schemas"]["DisplayLanguage"] | null;
             block_level?: components["schemas"]["CustomerBlockLevel"];
             block_reason?: string | null;
+            payment_terms_days?: number | null;
+            payment_terms_text?: string | null;
             custom_fields?: {
                 [key: string]: unknown;
             };

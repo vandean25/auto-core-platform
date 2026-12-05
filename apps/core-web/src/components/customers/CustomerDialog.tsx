@@ -30,6 +30,7 @@ import {
   canEditCustomerBlock,
   CustomerDialogBlockFields,
 } from './CustomerBlockEditorSection'
+import { CustomerPaymentTermsFields } from './CustomerPaymentTermsFields'
 import { CustomerPriceGroupField } from './CustomerPriceGroupField'
 import { useCustomerDialogSubmit } from './use-customer-dialog-submit'
 
@@ -58,6 +59,8 @@ const DEFAULT_CUSTOMER: Partial<Customer> = {
     address_city: '',
     address_zip: '',
     address_country: 'AT',
+    payment_terms_days: null,
+    payment_terms_text: '',
 }
 
 export function CustomerDialog({ customer, trigger, open: controlledOpen, onOpenChange, onCreate }: CustomerDialogProps) {
@@ -307,6 +310,7 @@ export function CustomerDialog({ customer, trigger, open: controlledOpen, onOpen
                                 )}
                             />
                         </div>
+                        <CustomerPaymentTermsFields control={form.control} />
                         <CustomerPriceGroupField control={form.control} enabled={isOpen} />
                         {canEditBlock ? (
                             <CustomerDialogBlockFields
