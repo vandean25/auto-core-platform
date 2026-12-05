@@ -257,7 +257,12 @@
     "zip": "ZIP",
     "country": "Country",
     "cancel": "Cancel",
-    "save": "Save"
+    "save": "Save",
+    "priceGroup": {
+      "label": "Price group",
+      "none": "None",
+      "inactiveSuffix": "inactive"
+    }
   },
   "activity": {
     "loading": "Loading activity…",

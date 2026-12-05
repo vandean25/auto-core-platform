@@ -257,7 +257,12 @@
     "zip": "PLZ",
     "country": "Land",
     "cancel": "Abbrechen",
-    "save": "Speichern"
+    "save": "Speichern",
+    "priceGroup": {
+      "label": "Preisgruppe",
+      "none": "Keine",
+      "inactiveSuffix": "inaktiv"
+    }
   },
   "activity": {
     "loading": "Verlauf wird geladen…",
