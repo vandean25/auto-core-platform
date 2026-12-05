@@ -261,6 +261,11 @@
     "country": "Country",
     "cancel": "Cancel",
     "save": "Save",
+    "priceGroup": {
+      "label": "Price group",
+      "none": "None",
+      "inactiveSuffix": "inactive"
+    },
     "paymentTerms": {
       "section": "Payment terms",
       "days": "Payment term (days)",

@@ -130,6 +130,7 @@ export const AUDITED_MODELS = new Set([
   'Brand',
   'FinanceSettings',
   'LaborCategory',
+  'LaborPriceGroup',
   'LaborRate',
   'TenantMember',
   'VehiclePurchase',

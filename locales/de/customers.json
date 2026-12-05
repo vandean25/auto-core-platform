@@ -261,6 +261,11 @@
     "country": "Land",
     "cancel": "Abbrechen",
     "save": "Speichern",
+    "priceGroup": {
+      "label": "Preisgruppe",
+      "none": "Keine",
+      "inactiveSuffix": "inaktiv"
+    },
     "paymentTerms": {
       "section": "Zahlungsbedingungen",
       "days": "Zahlungsziel (Tage)",
